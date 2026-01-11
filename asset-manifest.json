@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Dil-24/business_web_my/static/css/main.696bb2c0.css",
+    "main.js": "/Dil-24/business_web_my/static/js/main.f4675f02.js",
+    "static/js/453.a4e72807.chunk.js": "/Dil-24/business_web_my/static/js/453.a4e72807.chunk.js",
+    "index.html": "/Dil-24/business_web_my/index.html",
+    "main.696bb2c0.css.map": "/Dil-24/business_web_my/static/css/main.696bb2c0.css.map",
+    "main.f4675f02.js.map": "/Dil-24/business_web_my/static/js/main.f4675f02.js.map",
+    "453.a4e72807.chunk.js.map": "/Dil-24/business_web_my/static/js/453.a4e72807.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.696bb2c0.css",
+    "static/js/main.f4675f02.js"
+  ]
+}
